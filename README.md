@@ -7,6 +7,7 @@ An adjustable adult body for Blender: sex, age, face shape, expressions and eyel
 - **Adults from 25 to 90,** female, male or anything between
 - **75 face settings** for the skull, brows, eyes, nose, cheeks, mouth, jaw and ears
 - **Expressions:** eyelids that really close, a smile, a frown, worry, raised brows and a jaw that opens
+- **Speech:** five lip shapes that mix to make any sound
 - **MakeHuman's vertex order is kept,** so things fitted to its base mesh can still be fitted
 - **CC0:** free for anything, with no credit needed
 
@@ -93,5 +94,6 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.2.0:** adds five lip shapes for speech: Pucker, Funnel, Wide lips, Press lips and Lower lip in
 - **1.1.0:** adds Brow up left, Brow up right, Frown and Worry. The smile is wider and more natural, so the same Smile value looks different. The lip colour area reaches the corners of the mouth
 - **1.0.0:** first version

@@ -4,7 +4,7 @@
   "name": "human-body",
   "title": "Human body",
   "description": "An adjustable adult body for Blender: sex, age, face shape, expressions and eyelids that close.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "type": "model",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/human-body",
@@ -86,6 +86,51 @@
             "min": 0.0,
             "max": 1.0,
             "description": "Raises the inner ends of the brows"
+          },
+          {
+            "name": "Pucker",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Rounds the lips, as for oo and w"
+          },
+          {
+            "name": "Funnel",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Flares the lips forwards, as for sh and ch"
+          },
+          {
+            "name": "Wide lips",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Stretches the mouth sideways, as for ee"
+          },
+          {
+            "name": "Press lips",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "As for m, b and p"
+          },
+          {
+            "name": "Lower lip in",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Tucks the lower lip under the upper teeth, as for f and v"
           },
           {
             "name": "Look left",
@@ -620,9 +665,16 @@
           "pose brow left",
           "pose brow right",
           "pose frown",
+          "pose funnel",
           "pose jaw",
+          "pose lip edge",
+          "pose lip in",
+          "pose press",
+          "pose pucker",
           "pose smile left",
           "pose smile right",
+          "pose tuck",
+          "pose wide",
           "pose worry",
           "rest",
           "shape female old",
