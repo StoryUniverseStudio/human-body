@@ -1,0 +1,48 @@
+# Human body: notes for AI agents
+
+An adjustable adult body for Blender: sex, age, face shape, expressions and eyelids that close. `README.md` explains it to people.
+
+**Read the [shared guide](https://github.com/StoryUniverseStudio/asset-format/blob/main/AGENT_GUIDE.md) first.** It covers getting, linking, changing and releasing any of our assets. This file covers only what is special about this one.
+
+## Files
+
+| File | What it is |
+|---|---|
+| `Human body.blend` | The node group `Human body`. **This is the master** |
+| `asset.json` | The version, every setting with its limits, and what it needs |
+
+## Use it from Python
+
+Run this from the repository folder.
+
+```python
+import bpy
+
+def load(path, *names):   # links node groups, objects or materials by name
+    with bpy.data.libraries.load(path, link=True, relative=False) as (src, dst):
+        for kind, name in names: setattr(dst, kind, [name])
+    return [getattr(dst, kind)[0] for kind, name in names]
+
+def put(obj, group, **settings):   # adds the group as a modifier and changes settings
+    mod = obj.modifiers.new(group.name, "NODES"); mod.node_group = group
+    ids = {s.name: s.identifier for s in group.interface.items_tree if s.item_type == "SOCKET" and s.in_out == "INPUT"}
+    for name, value in settings.items(): getattr(mod.properties.inputs, ids[name.replace("_", " ")]).value = value
+    return mod
+
+group, model = load("Human body.blend", ("node_groups", "Human body"), ("objects", "Human body"))
+body = bpy.data.objects.new("Body", model.data); bpy.context.scene.collection.objects.link(body)
+put(body, group, Bust_only=True, Age=60.0, Jaw_width=0.4, Blink_left=1.0)
+```
+
+## What to rely on
+
+- **Origin:** on the floor between the feet. The front faces -Y. Units are metres.
+- **The mesh** has 19,158 vertices in MakeHuman's order. The first 13,380 are the body and the rest are fitting helpers, hidden unless Fitting helpers is on.
+- **Shapes are attributes, not shape keys.** `shape` is the four ages and sexes, `face` the face settings, `lids` the open and shut lids, and `pose` the expressions.
+- **Other parts read** `rest` (the stored place of the skin, in millimetres from the point between the eyes), `inside`, `lash upper`, `lash lower`, `lid turn` and `anchor`. Keep them.
+- **Eye positions** are custom properties on the object, such as `Eye, female young`, for the person's left eye. The right one mirrors it.
+- **Eye diameter, Cornea width and Cornea bulge** must match the eye, or the lids won't fit it.
+
+## Change it
+
+Edit the node group in the Blender file. Keep setting, attribute and material names the same, because [Human head](https://github.com/StoryUniverseStudio/human-head) depends on them. Then follow the shared guide.
