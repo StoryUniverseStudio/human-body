@@ -6,7 +6,7 @@ An adjustable adult body for Blender: sex, age, face shape, expressions and eyel
 
 - **Adults from 25 to 90,** female, male or anything between
 - **75 face settings** for the skull, brows, eyes, nose, cheeks, mouth, jaw and ears
-- **Eyelids that really close,** a smile, and a jaw that opens
+- **Expressions:** eyelids that really close, a smile, a frown, worry, raised brows and a jaw that opens
 - **MakeHuman's vertex order is kept,** so things fitted to its base mesh can still be fitted
 - **CC0:** free for anything, with no credit needed
 
@@ -31,6 +31,10 @@ It's a plain, unclothed body made for heads and shoulders. The face has had the 
 | Smile right |  | 0 to 1 |
 | Lips apart |  | 0 to 1 |
 | Jaw open |  | 0 to 1 |
+| Brow up left | Raises the whole brow | 0 to 1 |
+| Brow up right |  | 0 to 1 |
+| Frown | Lowers the brows and draws them together | 0 to 1 |
+| Worry | Raises the inner ends of the brows | 0 to 1 |
 | Look left | Where the eyes point, so that the lids ride over the cornea. Towards the person's own left | -0.70 to 0.70 radians |
 | Look up |  | -0.60 to 0.60 radians |
 | Eye diameter |  | 20 to 28 mm |
@@ -61,7 +65,7 @@ It's a plain, unclothed body made for heads and shoulders. The face has had the 
 
 ## Where it comes from
 
-The mesh, the ages, the face settings and the expressions come from MakeHuman's CC0 files. These things were changed for realism: the skull is wider and rounder, the eyes are about 5 mm further apart, the lids are fitted to a round eye, and the lips meet. The skull follows a [small published study](https://pmc.ncbi.nlm.nih.gov/articles/PMC3897424/), and the eye spacing follows [published averages](https://pubmed.ncbi.nlm.nih.gov/23330061/).
+The mesh, the ages, the face settings and the expressions come from MakeHuman's CC0 files. These things were changed for realism: the skull is wider and rounder, the eyes are about 5 mm further apart, the lids are fitted to a round eye, the lips meet, and the smile is wider with thinner lips. The skull follows a [small published study](https://pmc.ncbi.nlm.nih.gov/articles/PMC3897424/), and the eye spacing follows [published averages](https://pubmed.ncbi.nlm.nih.gov/23330061/).
 
 No credit is required, but they deserve it:
 
@@ -89,4 +93,5 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.1.0:** adds Brow up left, Brow up right, Frown and Worry. The smile is wider and more natural, so the same Smile value looks different. The lip colour area reaches the corners of the mouth
 - **1.0.0:** first version
