@@ -1,14 +1,15 @@
 # Human body
 
-An adjustable adult body for Blender: sex, age, face shape, expressions and eyelids that close.
+An adjustable adult body for Blender: sex, age, height, build, ancestry, face shape, expressions and eyelids that close.
 
 ![Three adjusted heads in plain grey, from the front, at an angle and from the side](images/preview.jpg)
 
-- **Adults from 25 to 90,** female, male or anything between
+- **Adults from 18 to 100,** female, male or anything between
+- **Body settings:** height, body fat, muscle, ancestry, and the size of each part of the body
 - **75 face settings** for the skull, brows, eyes, nose, cheeks, mouth, jaw and ears
 - **Expressions:** eyelids that really close, a smile, a frown, worry, raised brows and a jaw that opens
 - **Speech:** five lip shapes that mix to make any sound
-- **MakeHuman's vertex order is kept,** so things fitted to its base mesh can still be fitted
+- **MakeHuman's vertex order is kept,** with a plain [fitting mesh](#fitting-mesh) for clothes and rigs
 - **CC0:** free for anything, with no credit needed
 
 ## How to use it
@@ -17,14 +18,14 @@ Append the **Human body** object from `Human body.blend`, then change the settin
 
 Made and tested in Blender 5.3 with Cycles. Older versions haven't been tested. It's one part of [Human head](https://github.com/StoryUniverseStudio/human-head), which puts them all together.
 
-It's a plain, unclothed body made for heads and shoulders. The face has had the most work. Below the neck it's MakeHuman's average build, with no added detail.
+It's a plain, unclothed body. The face has had the most work. Below the neck there's no added skin detail.
 
 ## Settings
 
 | Setting | What it does | Range |
 |---|---|---|
 | Sex | 0 is female, 1 is male, by average proportions | 0 to 1 |
-| Age | In years | 25 to 90 |
+| Age | In years | 18 to 100 |
 | Eye spacing | Added to the distance between the eyes | -6.8 to 9.2 mm |
 | Blink left | On the person's own left | 0 to 1 |
 | Blink right |  | 0 to 1 |
@@ -47,6 +48,16 @@ It's a plain, unclothed body made for heads and shoulders. The face has had the 
 | Detail | Hero for close-ups, Standard for a few metres away, Background for filling a scene | Hero, Standard, Background |
 | Bust only | Leaves out everything below the shoulders, for close-ups |  |
 | Fitting helpers | Keeps MakeHuman's hidden helper shapes, for fitting clothes |  |
+| Fitting mesh | Gives only the [fitting mesh](#fitting-mesh) | |
+| Stature | Short to tall. 0 is the average for the sex. The head grows less than the body | -1 to 1 |
+| Body fat | Lean to heavy | -1 to 1 |
+| Muscle | Slight to strong | -1 to 1 |
+| Proportions | Uneven to classical | -1 to 1 |
+| African | Its share of the ancestry, against the other two. All three start even | 0 to 1 |
+| Asian |  | 0 to 1 |
+| European |  | 0 to 1 |
+| Ancestry in the face | 0 keeps the face as it is and changes only the body | 0 to 1 |
+| Torso length | Below -1 is for the height people lose with age | -3 to 1 |
 | Oval | Face shape, 0 to 1 | 0 to 1 |
 | Round | Face shape, 0 to 1 | 0 to 1 |
 | Square | Face shape, 0 to 1 | 0 to 1 |
@@ -55,18 +66,27 @@ It's a plain, unclothed body made for heads and shoulders. The face has had the 
 | Inverted triangular | Face shape, 0 to 1 | 0 to 1 |
 | Diamond | Face shape, 0 to 1 | 0 to 1 |
 
-**From -1 to 1, where 0 is average:** Head width, Head height, Head depth, Fullness, Forehead height, Forehead slope, Temples, Brow height, Brow angle, Brow ridge, Eye width, Eye opening, Outer corner, Inner corner, Lid fold height, Lid fold depth, Lid fold angle, Inner fold, Eye bags, Nose length, Nose width, Nose depth, Bridge width, Middle width, Bridge height, Nose hump, Nose curve, Tip width, Tip height, Nose base, Nostril width, Nostril flare, Nostril angle, Cheekbones, Cheek fullness, Inner cheeks, Cheek height, Laugh lines, Mouth width, Mouth height, Mouth forward, Mouth corners, Upper lip fullness, Lower lip fullness, Upper lip height, Lower lip height, Cupid's bow, Philtrum, Chin height, Chin width, Chin forward, Chin cleft, Jaw width, Jaw length, Underbite, Ear size, Ears out, Ear lobes, Neck width, Neck depth, Uneven brows, Uneven cheeks, Uneven jaw, Uneven mouth, Uneven nose.
+**The body, from -1 to 1, where 0 is average:** Shoulder width, Chest, Underbust, Waist, Belly, Hips, Bottom, Bust size, Bust firmness, Bust height, Arm length, Leg length, Upper arm, Forearm, Thigh, Calf, Hand size, Foot size. Bust size and Bust firmness only change women.
+
+**The face, from -1 to 1, where 0 is average:** Head width, Head height, Head depth, Fullness, Forehead height, Forehead slope, Temples, Brow height, Brow angle, Brow ridge, Eye width, Eye opening, Outer corner, Inner corner, Lid fold height, Lid fold depth, Lid fold angle, Inner fold, Eye bags, Nose length, Nose width, Nose depth, Bridge width, Middle width, Bridge height, Nose hump, Nose curve, Tip width, Tip height, Nose base, Nostril width, Nostril flare, Nostril angle, Cheekbones, Cheek fullness, Inner cheeks, Cheek height, Laugh lines, Mouth width, Mouth height, Mouth forward, Mouth corners, Upper lip fullness, Lower lip fullness, Upper lip height, Lower lip height, Cupid's bow, Philtrum, Chin height, Chin width, Chin forward, Chin cleft, Jaw width, Jaw length, Underbite, Ear size, Ears out, Ear lobes, Neck width, Neck depth, Uneven brows, Uneven cheeks, Uneven jaw, Uneven mouth, Uneven nose.
 
 **Material slots:** Skin.
 
+## Fitting mesh
+
+Turn on **Fitting mesh** to get a plain surface for fitting clothes and placing a skeleton. It has MakeHuman's 19,158 points and 18,486 faces, in the same order for every person. It follows age, build and face shape, and ignores expressions and Detail. [hm08-fit-1.json](specification/hm08-fit-1.json) describes it for programs: the point groups, and the points that give both ends of 163 bones.
+
 ## Limits
 
-- It covers average ancestry and average build only.
+- The average build is MakeHuman's, which is slim compared with many real people.
+- Ancestry changes shape only, not colour.
+- Past 90, the changes with age are our own estimate.
+- The fitting mesh is new. No clothes or skeleton have been fitted to it yet.
 - It has no rig, so it can't be posed yet.
 
 ## Where it comes from
 
-The mesh, the ages, the face settings and the expressions come from MakeHuman's CC0 files. These things were changed for realism: the skull is wider and rounder, the eyes are about 5 mm further apart, the lids are fitted to a round eye, the lips meet, and the smile is wider with thinner lips. The skull follows a [small published study](https://pmc.ncbi.nlm.nih.gov/articles/PMC3897424/), and the eye spacing follows [published averages](https://pubmed.ncbi.nlm.nih.gov/23330061/).
+The mesh, the ages, the builds, the ancestry shapes, the face settings, the expressions and the joint positions come from MakeHuman's CC0 files. These things were changed for realism: the skull is wider and rounder, the eyes are about 5 mm further apart, the lids are fitted to a round eye, the lips meet, and the smile is wider with thinner lips. The skull follows a [small published study](https://pmc.ncbi.nlm.nih.gov/articles/PMC3897424/), and the eye spacing follows [published averages](https://pubmed.ncbi.nlm.nih.gov/23330061/).
 
 No credit is required, but they deserve it:
 
@@ -94,6 +114,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.3.0:** adds height, build, ancestry and body part settings, and the fitting mesh. Age now runs from 18 to 100. People made with 1.2.0 stay the same
 - **1.2.0:** adds five lip shapes for speech: Pucker, Funnel, Wide lips, Press lips and Lower lip in
 - **1.1.0:** adds Brow up left, Brow up right, Frown and Worry. The smile is wider and more natural, so the same Smile value looks different. The lip colour area reaches the corners of the mouth
 - **1.0.0:** first version

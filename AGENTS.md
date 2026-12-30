@@ -1,6 +1,6 @@
 # Human body: notes for AI agents
 
-An adjustable adult body for Blender: sex, age, face shape, expressions and eyelids that close. `README.md` explains it to people.
+An adjustable adult body for Blender: sex, age, height, build, ancestry, face shape, expressions and eyelids that close. `README.md` explains it to people.
 
 **Read the [shared guide](https://github.com/StoryUniverseStudio/asset-format/blob/main/AGENT_GUIDE.md) first.** It covers getting, linking, changing and releasing any of our assets. This file covers only what is special about this one.
 
@@ -9,6 +9,7 @@ An adjustable adult body for Blender: sex, age, face shape, expressions and eyel
 | File | What it is |
 |---|---|
 | `Human body.blend` | The node group `Human body`. **This is the master** |
+| `specification/hm08-fit-1.json` | The fitting mesh: point groups, joints and rest pose |
 | `asset.json` | The version, every setting with its limits, and what it needs |
 
 ## Use it from Python
@@ -38,10 +39,12 @@ put(body, group, Bust_only=True, Age=60.0, Jaw_width=0.4, Blink_left=1.0)
 
 - **Origin:** on the floor between the feet. The front faces -Y. Units are metres.
 - **The mesh** has 19,158 vertices in MakeHuman's order. The first 13,380 are the body and the rest are fitting helpers, hidden unless Fitting helpers is on.
-- **Shapes are attributes, not shape keys.** `shape` is the four ages and sexes, `face` the face settings, `lids` the open and shut lids, and `pose` the expressions.
+- **Shapes are attributes, not shape keys.** `shape` is the four ages and sexes, `face` the face settings, `lids` the open and shut lids, `pose` the expressions, and the attributes starting with `form` the build, height and ancestry.
 - **Other parts read** `rest` (the stored place of the skin, in millimetres from the point between the eyes), `inside`, `lash upper`, `lash lower`, `lid turn` and `anchor`. Keep them.
-- **Eye positions** are custom properties on the object, such as `Eye, female young`, for the person's left eye. The right one mirrors it.
+- **Eye positions** are custom properties on the object, such as `Eye, female young`, for the person's left eye. The right one mirrors it. Only Sex, Age, Stature, Leg length and Torso length move the eyes; the recipe of Human head shows the sums.
 - **Eye diameter, Cornea width and Cornea bulge** must match the eye, or the lids won't fit it.
+- **For clothes and rigs,** turn on Fitting mesh and read the evaluated mesh. Point order, faces and winding never change. Check it against `faces_sha256` in the specification.
+- **An even ancestry mix changes nothing.** The three shapes add up to zero, so keep it that way.
 
 ## Change it
 
