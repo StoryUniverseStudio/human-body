@@ -8,7 +8,7 @@ An adjustable body for Blender, from birth to 100: sex, age, height, build, ance
 
 | File | What it is |
 |---|---|
-| `Human body.blend` | The node group `Human body`. **This is the master** |
+| `Human body.blend` | The node group `Human body` |
 | `specification/hm08-fit-1.json` | The fitting mesh: point groups, joints and rest pose |
 | `asset.json` | The version, every setting with its limits, and what it needs |
 
@@ -43,6 +43,7 @@ put(body, group, Bust_only=True, Age=60.0, Jaw_width=0.4, Blink_left=1.0)
 - **Other parts read** `rest` (the stored place of the skin, in millimetres from the point between the eyes), `inside`, `lash upper`, `lash lower`, `lid turn` and `anchor`. Keep them.
 - **Eye positions** are custom properties on the object, such as `Eye, female young`, for the person's left eye. The right one mirrors it. Only Sex, Age, Stature, Leg length and Torso length move the eyes; the recipe of Human head shows the sums.
 - **Eye diameter, Cornea width and Cornea bulge** must match the eye, or the lids won't fit it.
+- **Ready-made versions** are fixed shapes. Every setting under `movement` in `asset.json` is lost there.
 - **For clothes and rigs,** turn on Fitting mesh and read the evaluated mesh. Point order, faces and winding never change. Check it against `faces_sha256` in the specification.
 - **Under 18 stays plain.** The chest is smooth (`form plain`), the bust settings do nothing, and the `helper-genital` points fold to one spot, so don't fit anything to them. Keep it that way.
 - **From 18 up, the child shapes have no effect,** and from 2 up the baby shapes have none. Keep it exact, or saved people change.
@@ -51,4 +52,4 @@ put(body, group, Bust_only=True, Age=60.0, Jaw_width=0.4, Blink_left=1.0)
 
 ## Change it
 
-Edit the node group in the Blender file. Keep setting, attribute and material names the same, because [Human head](https://github.com/StoryUniverseStudio/human-head) depends on them. Then follow the shared guide.
+The script is `human-body/make.py` in [Asset authoring](https://github.com/StoryUniverseStudio/asset-authoring), and `human/README.md` there says what it needs. Change it there, make the Blender file again with its `build.py`, then follow the shared guide. Keep setting, attribute and material names the same, because [Human head](https://github.com/StoryUniverseStudio/human-head) depends on them. Common people are `presets` in `asset.json`.

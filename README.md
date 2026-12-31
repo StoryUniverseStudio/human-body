@@ -72,6 +72,30 @@ It's a plain, unclothed body, like a shop dummy. Under 18 the chest is smooth an
 
 **Material slots:** Skin.
 
+## Common people
+
+These are settings, not finished files. Each one is under `presets` in [asset.json](asset.json), so you can set the same numbers yourself, or have a finished shape made. For that you need [Asset format](https://github.com/StoryUniverseStudio/asset-format) in a folder beside this one:
+
+```
+blender -b --factory-startup --python-exit-code 1 -P ../asset-format/compile.py -- asset.json --library .. --make "newborn:Hero"
+```
+
+Each is a plain grey body with no eyes or teeth. For a whole person, set the same age and sex in [Human head](https://github.com/StoryUniverseStudio/human-head).
+
+| Name | Settings |
+|---|---|
+| Newborn | Age 0, Eye diameter 17 mm, Cornea width 10 mm |
+| One-year-old | Age 1, Eye diameter 20 mm |
+| Child aged 5 | Age 5, Eye diameter 22.06 mm |
+| Child aged 10 | Age 10, Eye diameter 23.31 mm |
+| Teenager | Age 15, Eye diameter 23.95 mm |
+| Woman | The starting values |
+| Man | Sex 1 |
+| Tall man | Sex 1, Stature 0.32411 |
+| Short woman | Stature -0.25429 |
+| Old woman | Age 80 |
+| Old man | Sex 1, Age 80 |
+
 ## Fitting mesh
 
 Turn on **Fitting mesh** to get a plain surface for fitting clothes and placing a skeleton. It has MakeHuman's 19,158 points and 18,486 faces, in the same order for every person. It follows age, build and face shape, and ignores expressions and Detail. [hm08-fit-1.json](specification/hm08-fit-1.json) describes it for programs: the point groups, and the points that give both ends of 163 bones.
@@ -116,6 +140,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.6.0:** adds common people under `presets`, lists the settings that move something, and says that the body follows the `hm08-fit` specification. The material slot starts with a plain grey instead of empty. The shape and settings are the same. The script that makes it is now in [Asset authoring](https://github.com/StoryUniverseStudio/asset-authoring)
 - **1.5.0:** Age now starts at birth. Also fixes the lining of the mouth, which could show through the skin with the jaw wide open or with strong expressions. Nothing else changes from 2 up
 - **1.4.0:** Age now starts at 2, with children's proportions. Nothing changes from 18 up
 - **1.3.0:** adds height, build, ancestry and body part settings, and the fitting mesh. Age now runs from 18 to 100. People made with 1.2.0 stay the same

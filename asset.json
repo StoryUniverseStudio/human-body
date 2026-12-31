@@ -1,10 +1,10 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.6.1/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.7.1/asset.schema.json",
   "schema": 1,
   "name": "human-body",
   "title": "Human body",
   "description": "An adjustable body for Blender, from birth to 100: sex, age, height, build, ancestry, face shape, expressions and eyelids that close.",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "type": "model",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/human-body",
@@ -1004,5 +1004,115 @@
       },
       {"name": "Human body", "kind": "object", "file": "Human body.blend"}
     ]
-  }
+  },
+  "presets": [
+    {
+      "id": "newborn",
+      "name": "Newborn",
+      "offer": {"kind": "object", "name": "Human body"},
+      "settings": {"Age": 0, "Eye diameter": 0.017, "Cornea width": 0.01},
+      "open": true
+    },
+    {
+      "id": "one-year-old",
+      "name": "One-year-old",
+      "offer": {"kind": "object", "name": "Human body"},
+      "settings": {"Age": 1, "Eye diameter": 0.02},
+      "open": true
+    },
+    {
+      "id": "child-aged-5",
+      "name": "Child aged 5",
+      "offer": {"kind": "object", "name": "Human body"},
+      "settings": {"Age": 5, "Eye diameter": 0.02206},
+      "open": true
+    },
+    {
+      "id": "child-aged-10",
+      "name": "Child aged 10",
+      "offer": {"kind": "object", "name": "Human body"},
+      "settings": {"Age": 10, "Eye diameter": 0.02331},
+      "open": true
+    },
+    {
+      "id": "teenager",
+      "name": "Teenager",
+      "offer": {"kind": "object", "name": "Human body"},
+      "settings": {"Age": 15, "Eye diameter": 0.02395},
+      "open": true
+    },
+    {"id": "woman", "name": "Woman", "offer": {"kind": "object", "name": "Human body"}, "settings": {}, "open": true},
+    {"id": "man", "name": "Man", "offer": {"kind": "object", "name": "Human body"}, "settings": {"Sex": 1}, "open": true},
+    {
+      "id": "tall-man",
+      "name": "Tall man",
+      "offer": {"kind": "object", "name": "Human body"},
+      "settings": {"Sex": 1, "Stature": 0.32411},
+      "open": true
+    },
+    {
+      "id": "short-woman",
+      "name": "Short woman",
+      "offer": {"kind": "object", "name": "Human body"},
+      "settings": {"Stature": -0.25429},
+      "open": true
+    },
+    {"id": "old-woman", "name": "Old woman", "offer": {"kind": "object", "name": "Human body"}, "settings": {"Age": 80}, "open": true},
+    {"id": "old-man", "name": "Old man", "offer": {"kind": "object", "name": "Human body"}, "settings": {"Sex": 1, "Age": 80}, "open": true}
+  ],
+  "movement": [
+    {
+      "offer": {"kind": "node_group", "name": "Human body"},
+      "setting": "Blink left",
+      "kind": "shape",
+      "about": "The lids slide over the eye"
+    },
+    {
+      "offer": {"kind": "node_group", "name": "Human body"},
+      "setting": "Blink right",
+      "kind": "shape",
+      "about": "The lids slide over the eye"
+    },
+    {"offer": {"kind": "node_group", "name": "Human body"}, "setting": "Smile left", "kind": "shape"},
+    {"offer": {"kind": "node_group", "name": "Human body"}, "setting": "Smile right", "kind": "shape"},
+    {"offer": {"kind": "node_group", "name": "Human body"}, "setting": "Brow up left", "kind": "shape"},
+    {"offer": {"kind": "node_group", "name": "Human body"}, "setting": "Brow up right", "kind": "shape"},
+    {"offer": {"kind": "node_group", "name": "Human body"}, "setting": "Frown", "kind": "shape"},
+    {"offer": {"kind": "node_group", "name": "Human body"}, "setting": "Worry", "kind": "shape"},
+    {"offer": {"kind": "node_group", "name": "Human body"}, "setting": "Lips apart", "kind": "shape"},
+    {"offer": {"kind": "node_group", "name": "Human body"}, "setting": "Jaw open", "kind": "shape"},
+    {"offer": {"kind": "node_group", "name": "Human body"}, "setting": "Pucker", "kind": "shape"},
+    {"offer": {"kind": "node_group", "name": "Human body"}, "setting": "Funnel", "kind": "shape"},
+    {"offer": {"kind": "node_group", "name": "Human body"}, "setting": "Wide lips", "kind": "shape"},
+    {"offer": {"kind": "node_group", "name": "Human body"}, "setting": "Press lips", "kind": "shape"},
+    {"offer": {"kind": "node_group", "name": "Human body"}, "setting": "Lower lip in", "kind": "shape"},
+    {
+      "offer": {"kind": "node_group", "name": "Human body"},
+      "setting": "Look left",
+      "kind": "shape",
+      "about": "The lids follow the eye. The eye itself is a separate part"
+    },
+    {
+      "offer": {"kind": "node_group", "name": "Human body"},
+      "setting": "Look up",
+      "kind": "shape",
+      "about": "The lids follow the eye. The eye itself is a separate part"
+    }
+  ],
+  "provides": [
+    {
+      "specification": "github:StoryUniverseStudio/human-body/hm08-fit",
+      "version": 1,
+      "offer": {"kind": "node_group", "name": "Human body"},
+      "settings": {"Fitting mesh": true},
+      "file": "specification/hm08-fit-1.json"
+    },
+    {
+      "specification": "github:StoryUniverseStudio/human-body/hm08-fit",
+      "version": 1,
+      "offer": {"kind": "object", "name": "Human body"},
+      "settings": {"Fitting mesh": true},
+      "file": "specification/hm08-fit-1.json"
+    }
+  ]
 }
