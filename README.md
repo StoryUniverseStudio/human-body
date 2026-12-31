@@ -1,10 +1,10 @@
 # Human body
 
-An adjustable body for Blender, from age 2 to 100: sex, age, height, build, ancestry, face shape, expressions and eyelids that close.
+An adjustable body for Blender, from birth to 100: sex, age, height, build, ancestry, face shape, expressions and eyelids that close.
 
 ![Three adjusted heads in plain grey, from the front, at an angle and from the side](images/preview.jpg)
 
-- **Ages 2 to 100,** female, male or anything between
+- **From birth to 100,** female, male or anything between
 - **Body settings:** height, body fat, muscle, ancestry, and the size of each part of the body
 - **75 face settings** for the skull, brows, eyes, nose, cheeks, mouth, jaw and ears
 - **Expressions:** eyelids that really close, a smile, a frown, worry, raised brows and a jaw that opens
@@ -25,7 +25,7 @@ It's a plain, unclothed body, like a shop dummy. Under 18 the chest is smooth an
 | Setting | What it does | Range |
 |---|---|---|
 | Sex | 0 is female, 1 is male, by average proportions | 0 to 1 |
-| Age | In years | 2 to 100 |
+| Age | In years. 0.5 is six months | 0 to 100 |
 | Eye spacing | Added to the distance between the eyes | -6.8 to 9.2 mm |
 | Blink left | On the person's own left | 0 to 1 |
 | Blink right |  | 0 to 1 |
@@ -80,14 +80,15 @@ Turn on **Fitting mesh** to get a plain surface for fitting clothes and placing 
 
 - The average build is MakeHuman's, which is slim compared with many real people.
 - Ancestry changes shape only, not colour.
-- Past 90, the changes with age are our own estimate. So are children's head size, limb lengths and faces. Their height follows the [WHO's](https://www.who.int/tools/growth-reference-data-for-5to19-years/indicators/height-for-age) medians.
+- Past 90, the changes with age are our own estimate. So are children's head size, limb lengths and faces. Their height follows the WHO's medians, [from birth to 5](https://www.who.int/tools/child-growth-standards/standards/length-height-for-age) and [from 5 to 19](https://www.who.int/tools/growth-reference-data-for-5to19-years/indicators/height-for-age).
+- A baby stands like everyone else, because there's no rig yet.
 - The chest changes from the smooth shape to the adult one in one step at 18.
 - The fitting mesh is new. No clothes or skeleton have been fitted to it yet.
 - It has no rig, so it can't be posed yet.
 
 ## Where it comes from
 
-The mesh, the ages, the builds, the ancestry shapes, the face settings, the expressions and the joint positions come from MakeHuman's CC0 files. These things were changed for realism: the skull is wider and rounder, the eyes are about 5 mm further apart, the lids are fitted to a round eye, the lips meet, and the smile is wider with thinner lips. The skull follows a [small published study](https://pmc.ncbi.nlm.nih.gov/articles/PMC3897424/), and the eye spacing follows [published averages](https://pubmed.ncbi.nlm.nih.gov/23330061/).
+The newborn is our own shape, made from MakeHuman's baby of about one year. The mesh, the other ages, the builds, the ancestry shapes, the face settings, the expressions and the joint positions come from MakeHuman's CC0 files. These things were changed for realism: the skull is wider and rounder, the eyes are about 5 mm further apart, the lids are fitted to a round eye, the lips meet, and the smile is wider with thinner lips. The skull follows a [small published study](https://pmc.ncbi.nlm.nih.gov/articles/PMC3897424/), and the eye spacing follows [published averages](https://pubmed.ncbi.nlm.nih.gov/23330061/).
 
 No credit is required, but they deserve it:
 
@@ -115,6 +116,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.5.0:** Age now starts at birth. Also fixes the lining of the mouth, which could show through the skin with the jaw wide open or with strong expressions. Nothing else changes from 2 up
 - **1.4.0:** Age now starts at 2, with children's proportions. Nothing changes from 18 up
 - **1.3.0:** adds height, build, ancestry and body part settings, and the fitting mesh. Age now runs from 18 to 100. People made with 1.2.0 stay the same
 - **1.2.0:** adds five lip shapes for speech: Pucker, Funnel, Wide lips, Press lips and Lower lip in
