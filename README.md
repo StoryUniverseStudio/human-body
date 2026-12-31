@@ -1,10 +1,10 @@
 # Human body
 
-An adjustable adult body for Blender: sex, age, height, build, ancestry, face shape, expressions and eyelids that close.
+An adjustable body for Blender, from age 2 to 100: sex, age, height, build, ancestry, face shape, expressions and eyelids that close.
 
 ![Three adjusted heads in plain grey, from the front, at an angle and from the side](images/preview.jpg)
 
-- **Adults from 18 to 100,** female, male or anything between
+- **Ages 2 to 100,** female, male or anything between
 - **Body settings:** height, body fat, muscle, ancestry, and the size of each part of the body
 - **75 face settings** for the skull, brows, eyes, nose, cheeks, mouth, jaw and ears
 - **Expressions:** eyelids that really close, a smile, a frown, worry, raised brows and a jaw that opens
@@ -18,14 +18,14 @@ Append the **Human body** object from `Human body.blend`, then change the settin
 
 Made and tested in Blender 5.3 with Cycles. Older versions haven't been tested. It's one part of [Human head](https://github.com/StoryUniverseStudio/human-head), which puts them all together.
 
-It's a plain, unclothed body. The face has had the most work. Below the neck there's no added skin detail.
+It's a plain, unclothed body, like a shop dummy. Under 18 the chest is smooth and there's no anatomical detail. The face has had the most work. Below the neck there's no added skin detail.
 
 ## Settings
 
 | Setting | What it does | Range |
 |---|---|---|
 | Sex | 0 is female, 1 is male, by average proportions | 0 to 1 |
-| Age | In years | 18 to 100 |
+| Age | In years | 2 to 100 |
 | Eye spacing | Added to the distance between the eyes | -6.8 to 9.2 mm |
 | Blink left | On the person's own left | 0 to 1 |
 | Blink right |  | 0 to 1 |
@@ -39,7 +39,7 @@ It's a plain, unclothed body. The face has had the most work. Below the neck the
 | Worry | Raises the inner ends of the brows | 0 to 1 |
 | Look left | Where the eyes point, so that the lids ride over the cornea. Towards the person's own left | -0.70 to 0.70 radians |
 | Look up |  | -0.60 to 0.60 radians |
-| Eye diameter |  | 20 to 28 mm |
+| Eye diameter | A child's eye is smaller. [Human head](https://github.com/StoryUniverseStudio/human-head) works it out | 14 to 28 mm |
 | Cornea width |  | 9 to 14 mm |
 | Cornea bulge |  | 0.5 to 2 mm |
 | Lid gap | Room for the tear film | 0 to 1 mm |
@@ -66,7 +66,7 @@ It's a plain, unclothed body. The face has had the most work. Below the neck the
 | Inverted triangular | Face shape, 0 to 1 | 0 to 1 |
 | Diamond | Face shape, 0 to 1 | 0 to 1 |
 
-**The body, from -1 to 1, where 0 is average:** Shoulder width, Chest, Underbust, Waist, Belly, Hips, Bottom, Bust size, Bust firmness, Bust height, Arm length, Leg length, Upper arm, Forearm, Thigh, Calf, Hand size, Foot size. Bust size and Bust firmness only change women.
+**The body, from -1 to 1, where 0 is average:** Shoulder width, Chest, Underbust, Waist, Belly, Hips, Bottom, Bust size, Bust firmness, Bust height, Arm length, Leg length, Upper arm, Forearm, Thigh, Calf, Hand size, Foot size. Bust size and Bust firmness only change women, and the bust settings do nothing under 18.
 
 **The face, from -1 to 1, where 0 is average:** Head width, Head height, Head depth, Fullness, Forehead height, Forehead slope, Temples, Brow height, Brow angle, Brow ridge, Eye width, Eye opening, Outer corner, Inner corner, Lid fold height, Lid fold depth, Lid fold angle, Inner fold, Eye bags, Nose length, Nose width, Nose depth, Bridge width, Middle width, Bridge height, Nose hump, Nose curve, Tip width, Tip height, Nose base, Nostril width, Nostril flare, Nostril angle, Cheekbones, Cheek fullness, Inner cheeks, Cheek height, Laugh lines, Mouth width, Mouth height, Mouth forward, Mouth corners, Upper lip fullness, Lower lip fullness, Upper lip height, Lower lip height, Cupid's bow, Philtrum, Chin height, Chin width, Chin forward, Chin cleft, Jaw width, Jaw length, Underbite, Ear size, Ears out, Ear lobes, Neck width, Neck depth, Uneven brows, Uneven cheeks, Uneven jaw, Uneven mouth, Uneven nose.
 
@@ -80,7 +80,8 @@ Turn on **Fitting mesh** to get a plain surface for fitting clothes and placing 
 
 - The average build is MakeHuman's, which is slim compared with many real people.
 - Ancestry changes shape only, not colour.
-- Past 90, the changes with age are our own estimate.
+- Past 90, the changes with age are our own estimate. So are children's head size, limb lengths and faces. Their height follows the [WHO's](https://www.who.int/tools/growth-reference-data-for-5to19-years/indicators/height-for-age) medians.
+- The chest changes from the smooth shape to the adult one in one step at 18.
 - The fitting mesh is new. No clothes or skeleton have been fitted to it yet.
 - It has no rig, so it can't be posed yet.
 
@@ -114,6 +115,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.4.0:** Age now starts at 2, with children's proportions. Nothing changes from 18 up
 - **1.3.0:** adds height, build, ancestry and body part settings, and the fitting mesh. Age now runs from 18 to 100. People made with 1.2.0 stay the same
 - **1.2.0:** adds five lip shapes for speech: Pucker, Funnel, Wide lips, Press lips and Lower lip in
 - **1.1.0:** adds Brow up left, Brow up right, Frown and Worry. The smile is wider and more natural, so the same Smile value looks different. The lip colour area reaches the corners of the mouth
