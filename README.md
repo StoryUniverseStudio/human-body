@@ -140,6 +140,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.6.1:** when a child says "f" or "v", the lower lip now meets the upper teeth all the way round. Nothing else changes
 - **1.6.0:** adds common people under `presets`, lists the settings that move something, and says that the body follows the `hm08-fit` specification. The material slot starts with a plain grey instead of empty. The shape and settings are the same. The script that makes it is now in [Asset authoring](https://github.com/StoryUniverseStudio/asset-authoring)
 - **1.5.0:** Age now starts at birth. Also fixes the lining of the mouth, which could show through the skin with the jaw wide open or with strong expressions. Nothing else changes from 2 up
 - **1.4.0:** Age now starts at 2, with children's proportions. Nothing changes from 18 up
