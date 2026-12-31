@@ -1,16 +1,31 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.7.1/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.8.0/asset.schema.json",
   "schema": 1,
   "name": "human-body",
   "title": "Human body",
   "description": "An adjustable body for Blender, from birth to 100: sex, age, height, build, ancestry, face shape, expressions and eyelids that close.",
-  "version": "1.6.1",
+  "version": "1.6.2",
   "type": "model",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/human-body",
-  "tags": ["adult", "anatomy", "ancestry", "baby", "body", "build", "character", "child", "face", "head", "human", "person"],
+  "tags": [
+    "adult",
+    "anatomy",
+    "ancestry",
+    "baby",
+    "body",
+    "build",
+    "character",
+    "child",
+    "face",
+    "head",
+    "human",
+    "person"
+  ],
   "thumbnail": "images/thumbnail.jpg",
-  "blender": {"tested": "5.3"},
+  "blender": {
+    "tested": "5.3"
+  },
   "sources": [
     {
       "title": "MakeHuman base mesh and targets",
@@ -35,7 +50,14 @@
             "max": 1.0,
             "description": "0 is female, 1 is male, by average proportions"
           },
-          {"name": "Age", "type": "number", "default": 30.0, "min": 0.0, "max": 100.0, "description": "In years"},
+          {
+            "name": "Age",
+            "type": "number",
+            "default": 30.0,
+            "min": 0.0,
+            "max": 100.0,
+            "description": "In years"
+          },
           {
             "name": "Eye spacing",
             "type": "number",
@@ -54,11 +76,46 @@
             "max": 1.0,
             "description": "On the person's own left"
           },
-          {"name": "Blink right", "type": "number", "unit": "factor", "default": 0.0, "min": 0.0, "max": 1.0},
-          {"name": "Smile left", "type": "number", "unit": "factor", "default": 0.0, "min": 0.0, "max": 1.0},
-          {"name": "Smile right", "type": "number", "unit": "factor", "default": 0.0, "min": 0.0, "max": 1.0},
-          {"name": "Lips apart", "type": "number", "unit": "factor", "default": 0.0, "min": 0.0, "max": 1.0},
-          {"name": "Jaw open", "type": "number", "unit": "factor", "default": 0.0, "min": 0.0, "max": 1.0},
+          {
+            "name": "Blink right",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0
+          },
+          {
+            "name": "Smile left",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0
+          },
+          {
+            "name": "Smile right",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0
+          },
+          {
+            "name": "Lips apart",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0
+          },
+          {
+            "name": "Jaw open",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0
+          },
           {
             "name": "Brow up left",
             "type": "number",
@@ -68,7 +125,14 @@
             "max": 1.0,
             "description": "Raises the whole brow"
           },
-          {"name": "Brow up right", "type": "number", "unit": "factor", "default": 0.0, "min": 0.0, "max": 1.0},
+          {
+            "name": "Brow up right",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0
+          },
           {
             "name": "Frown",
             "type": "number",
@@ -141,10 +205,38 @@
             "max": 0.7,
             "description": "Where the eyes point, so that the lids ride over the cornea. Towards the person's own left"
           },
-          {"name": "Look up", "type": "number", "unit": "rad", "default": 0.0, "min": -0.6, "max": 0.6},
-          {"name": "Eye diameter", "type": "number", "unit": "m", "default": 0.024, "min": 0.014, "max": 0.028},
-          {"name": "Cornea width", "type": "number", "unit": "m", "default": 0.0117, "min": 0.009, "max": 0.014},
-          {"name": "Cornea bulge", "type": "number", "unit": "m", "default": 0.0011, "min": 0.0005, "max": 0.002},
+          {
+            "name": "Look up",
+            "type": "number",
+            "unit": "rad",
+            "default": 0.0,
+            "min": -0.6,
+            "max": 0.6
+          },
+          {
+            "name": "Eye diameter",
+            "type": "number",
+            "unit": "m",
+            "default": 0.024,
+            "min": 0.014,
+            "max": 0.028
+          },
+          {
+            "name": "Cornea width",
+            "type": "number",
+            "unit": "m",
+            "default": 0.0117,
+            "min": 0.009,
+            "max": 0.014
+          },
+          {
+            "name": "Cornea bulge",
+            "type": "number",
+            "unit": "m",
+            "default": 0.0011,
+            "min": 0.0005,
+            "max": 0.002
+          },
           {
             "name": "Lid gap",
             "type": "number",
@@ -154,7 +246,14 @@
             "max": 0.001,
             "description": "Room for the tear film"
           },
-          {"name": "Lid thickness", "type": "number", "unit": "m", "default": 0.0009, "min": 0.0, "max": 0.003},
+          {
+            "name": "Lid thickness",
+            "type": "number",
+            "unit": "m",
+            "default": 0.0009,
+            "min": 0.0,
+            "max": 0.003
+          },
           {
             "name": "Smoothness",
             "type": "integer",
@@ -167,7 +266,11 @@
             "name": "Detail",
             "type": "choice",
             "default": "Hero",
-            "choices": ["Hero", "Standard", "Background"],
+            "choices": [
+              "Hero",
+              "Standard",
+              "Background"
+            ],
             "description": "Hero for close-ups, Standard for a few metres away, Background for filling a scene"
           },
           {
@@ -188,12 +291,57 @@
             "default": false,
             "description": "Gives only MakeHuman's own 19,158 points in their order, for fitting clothes and finding joints. Smoothness, Detail and Bust only do nothing"
           },
-          {"name": "Head width", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Head height", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Head depth", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Fullness", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Lean to full"},
-          {"name": "Oval", "type": "number", "unit": "factor", "default": 0.0, "min": 0.0, "max": 1.0, "description": "Face shape, 0 to 1"},
-          {"name": "Round", "type": "number", "unit": "factor", "default": 0.0, "min": 0.0, "max": 1.0, "description": "Face shape, 0 to 1"},
+          {
+            "name": "Head width",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Head height",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Head depth",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Fullness",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Lean to full"
+          },
+          {
+            "name": "Oval",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Face shape, 0 to 1"
+          },
+          {
+            "name": "Round",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Face shape, 0 to 1"
+          },
           {
             "name": "Square",
             "type": "number",
@@ -239,12 +387,55 @@
             "max": 1.0,
             "description": "Face shape, 0 to 1"
           },
-          {"name": "Forehead height", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Forehead slope", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Temples", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Hollow to full"},
-          {"name": "Brow height", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Brow angle", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Brow ridge", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
+          {
+            "name": "Forehead height",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Forehead slope",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Temples",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Hollow to full"
+          },
+          {
+            "name": "Brow height",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Brow angle",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Brow ridge",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
           {
             "name": "Eye width",
             "type": "number",
@@ -263,9 +454,30 @@
             "max": 1.0,
             "description": "Height of the opening"
           },
-          {"name": "Outer corner", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Inner corner", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Lid fold height", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
+          {
+            "name": "Outer corner",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Inner corner",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Lid fold height",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
           {
             "name": "Lid fold depth",
             "type": "number",
@@ -275,7 +487,14 @@
             "max": 1.0,
             "description": "Full and hooded to deep"
           },
-          {"name": "Lid fold angle", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
+          {
+            "name": "Lid fold angle",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
           {
             "name": "Inner fold",
             "type": "number",
@@ -285,27 +504,174 @@
             "max": 1.0,
             "description": "How far the skin covers the inner corner"
           },
-          {"name": "Eye bags", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Nose length", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Nose width", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Nose depth", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Bridge width", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Middle width", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Bridge height", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Nose hump", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Nose curve", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Tip width", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Tip height", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Nose base", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Nostril width", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Nostril flare", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Nostril angle", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Cheekbones", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Cheek fullness", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Inner cheeks", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Cheek height", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Laugh lines", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Mouth width", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
+          {
+            "name": "Eye bags",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Nose length",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Nose width",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Nose depth",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Bridge width",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Middle width",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Bridge height",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Nose hump",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Nose curve",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Tip width",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Tip height",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Nose base",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Nostril width",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Nostril flare",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Nostril angle",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Cheekbones",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Cheek fullness",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Inner cheeks",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Cheek height",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Laugh lines",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Mouth width",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
           {
             "name": "Mouth height",
             "type": "number",
@@ -315,26 +681,166 @@
             "max": 1.0,
             "description": "Where it sits on the face"
           },
-          {"name": "Mouth forward", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Mouth corners", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Upper lip fullness", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Lower lip fullness", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Upper lip height", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Lower lip height", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Cupid's bow", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Philtrum", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Chin height", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Chin width", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Chin forward", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Chin cleft", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Jaw width", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Jaw length", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Underbite", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Ear size", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Ears out", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Ear lobes", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Neck width", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Neck depth", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
+          {
+            "name": "Mouth forward",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Mouth corners",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Upper lip fullness",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Lower lip fullness",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Upper lip height",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Lower lip height",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Cupid's bow",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Philtrum",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Chin height",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Chin width",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Chin forward",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Chin cleft",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Jaw width",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Jaw length",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Underbite",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Ear size",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Ears out",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Ear lobes",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Neck width",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Neck depth",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
           {
             "name": "Uneven brows",
             "type": "number",
@@ -389,8 +895,24 @@
             "max": 1.0,
             "description": "Short to tall. 0 is the average for the sex. The head grows less than the body"
           },
-          {"name": "Body fat", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Lean to heavy"},
-          {"name": "Muscle", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Slight to strong"},
+          {
+            "name": "Body fat",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Lean to heavy"
+          },
+          {
+            "name": "Muscle",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Slight to strong"
+          },
           {
             "name": "Proportions",
             "type": "number",
@@ -436,8 +958,23 @@
             "max": 1.0,
             "description": "0 keeps the face as it is and changes only the body"
           },
-          {"name": "Shoulder width", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Chest", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Distance round it"},
+          {
+            "name": "Shoulder width",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Chest",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Distance round it"
+          },
           {
             "name": "Underbust",
             "type": "number",
@@ -447,8 +984,24 @@
             "max": 1.0,
             "description": "Distance round the ribs"
           },
-          {"name": "Waist", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Distance round it"},
-          {"name": "Belly", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Toned to rounded"},
+          {
+            "name": "Waist",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Distance round it"
+          },
+          {
+            "name": "Belly",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Toned to rounded"
+          },
           {
             "name": "Hips",
             "type": "number",
@@ -458,9 +1011,31 @@
             "max": 1.0,
             "description": "Distance round them"
           },
-          {"name": "Bottom", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Torso length", "type": "number", "unit": "factor", "default": 0.0, "min": -3.0, "max": 1.0},
-          {"name": "Bust size", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Women only"},
+          {
+            "name": "Bottom",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Torso length",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -3.0,
+            "max": 1.0
+          },
+          {
+            "name": "Bust size",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Women only"
+          },
           {
             "name": "Bust firmness",
             "type": "number",
@@ -470,9 +1045,30 @@
             "max": 1.0,
             "description": "Women only"
           },
-          {"name": "Bust height", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Arm length", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Leg length", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
+          {
+            "name": "Bust height",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Arm length",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Leg length",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
           {
             "name": "Upper arm",
             "type": "number",
@@ -491,12 +1087,44 @@
             "max": 1.0,
             "description": "Distance round it"
           },
-          {"name": "Thigh", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Distance round it"},
-          {"name": "Calf", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Distance round it"},
-          {"name": "Hand size", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0},
-          {"name": "Foot size", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0}
+          {
+            "name": "Thigh",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Distance round it"
+          },
+          {
+            "name": "Calf",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Distance round it"
+          },
+          {
+            "name": "Hand size",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          },
+          {
+            "name": "Foot size",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0
+          }
         ],
-        "slots": ["Skin"],
+        "slots": [
+          "Skin"
+        ],
         "attributes": [
           "UVMap",
           "anchor",
@@ -1004,98 +1632,290 @@
           "tuck"
         ]
       },
-      {"name": "Human body", "kind": "object", "file": "Human body.blend"}
+      {
+        "name": "Human body",
+        "kind": "object",
+        "file": "Human body.blend"
+      }
     ]
   },
   "presets": [
     {
       "id": "newborn",
       "name": "Newborn",
-      "offer": {"kind": "object", "name": "Human body"},
-      "settings": {"Age": 0, "Eye diameter": 0.017, "Cornea width": 0.01},
+      "offer": {
+        "kind": "object",
+        "name": "Human body"
+      },
+      "settings": {
+        "Age": 0,
+        "Eye diameter": 0.017,
+        "Cornea width": 0.01
+      },
       "open": true
     },
     {
       "id": "one-year-old",
       "name": "One-year-old",
-      "offer": {"kind": "object", "name": "Human body"},
-      "settings": {"Age": 1, "Eye diameter": 0.02},
+      "offer": {
+        "kind": "object",
+        "name": "Human body"
+      },
+      "settings": {
+        "Age": 1,
+        "Eye diameter": 0.02
+      },
       "open": true
     },
     {
       "id": "child-aged-5",
       "name": "Child aged 5",
-      "offer": {"kind": "object", "name": "Human body"},
-      "settings": {"Age": 5, "Eye diameter": 0.02206},
+      "offer": {
+        "kind": "object",
+        "name": "Human body"
+      },
+      "settings": {
+        "Age": 5,
+        "Eye diameter": 0.02206
+      },
       "open": true
     },
     {
       "id": "child-aged-10",
       "name": "Child aged 10",
-      "offer": {"kind": "object", "name": "Human body"},
-      "settings": {"Age": 10, "Eye diameter": 0.02331},
+      "offer": {
+        "kind": "object",
+        "name": "Human body"
+      },
+      "settings": {
+        "Age": 10,
+        "Eye diameter": 0.02331
+      },
       "open": true
     },
     {
       "id": "teenager",
       "name": "Teenager",
-      "offer": {"kind": "object", "name": "Human body"},
-      "settings": {"Age": 15, "Eye diameter": 0.02395},
+      "offer": {
+        "kind": "object",
+        "name": "Human body"
+      },
+      "settings": {
+        "Age": 15,
+        "Eye diameter": 0.02395
+      },
       "open": true
     },
-    {"id": "woman", "name": "Woman", "offer": {"kind": "object", "name": "Human body"}, "settings": {}, "open": true},
-    {"id": "man", "name": "Man", "offer": {"kind": "object", "name": "Human body"}, "settings": {"Sex": 1}, "open": true},
+    {
+      "id": "woman",
+      "name": "Woman",
+      "offer": {
+        "kind": "object",
+        "name": "Human body"
+      },
+      "settings": {},
+      "open": true
+    },
+    {
+      "id": "man",
+      "name": "Man",
+      "offer": {
+        "kind": "object",
+        "name": "Human body"
+      },
+      "settings": {
+        "Sex": 1
+      },
+      "open": true
+    },
     {
       "id": "tall-man",
       "name": "Tall man",
-      "offer": {"kind": "object", "name": "Human body"},
-      "settings": {"Sex": 1, "Stature": 0.32411},
+      "offer": {
+        "kind": "object",
+        "name": "Human body"
+      },
+      "settings": {
+        "Sex": 1,
+        "Stature": 0.32411
+      },
       "open": true
     },
     {
       "id": "short-woman",
       "name": "Short woman",
-      "offer": {"kind": "object", "name": "Human body"},
-      "settings": {"Stature": -0.25429},
+      "offer": {
+        "kind": "object",
+        "name": "Human body"
+      },
+      "settings": {
+        "Stature": -0.25429
+      },
       "open": true
     },
-    {"id": "old-woman", "name": "Old woman", "offer": {"kind": "object", "name": "Human body"}, "settings": {"Age": 80}, "open": true},
-    {"id": "old-man", "name": "Old man", "offer": {"kind": "object", "name": "Human body"}, "settings": {"Sex": 1, "Age": 80}, "open": true}
+    {
+      "id": "old-woman",
+      "name": "Old woman",
+      "offer": {
+        "kind": "object",
+        "name": "Human body"
+      },
+      "settings": {
+        "Age": 80
+      },
+      "open": true
+    },
+    {
+      "id": "old-man",
+      "name": "Old man",
+      "offer": {
+        "kind": "object",
+        "name": "Human body"
+      },
+      "settings": {
+        "Sex": 1,
+        "Age": 80
+      },
+      "open": true
+    }
   ],
   "movement": [
     {
-      "offer": {"kind": "node_group", "name": "Human body"},
+      "offer": {
+        "kind": "node_group",
+        "name": "Human body"
+      },
       "setting": "Blink left",
       "kind": "shape",
       "about": "The lids slide over the eye"
     },
     {
-      "offer": {"kind": "node_group", "name": "Human body"},
+      "offer": {
+        "kind": "node_group",
+        "name": "Human body"
+      },
       "setting": "Blink right",
       "kind": "shape",
       "about": "The lids slide over the eye"
     },
-    {"offer": {"kind": "node_group", "name": "Human body"}, "setting": "Smile left", "kind": "shape"},
-    {"offer": {"kind": "node_group", "name": "Human body"}, "setting": "Smile right", "kind": "shape"},
-    {"offer": {"kind": "node_group", "name": "Human body"}, "setting": "Brow up left", "kind": "shape"},
-    {"offer": {"kind": "node_group", "name": "Human body"}, "setting": "Brow up right", "kind": "shape"},
-    {"offer": {"kind": "node_group", "name": "Human body"}, "setting": "Frown", "kind": "shape"},
-    {"offer": {"kind": "node_group", "name": "Human body"}, "setting": "Worry", "kind": "shape"},
-    {"offer": {"kind": "node_group", "name": "Human body"}, "setting": "Lips apart", "kind": "shape"},
-    {"offer": {"kind": "node_group", "name": "Human body"}, "setting": "Jaw open", "kind": "shape"},
-    {"offer": {"kind": "node_group", "name": "Human body"}, "setting": "Pucker", "kind": "shape"},
-    {"offer": {"kind": "node_group", "name": "Human body"}, "setting": "Funnel", "kind": "shape"},
-    {"offer": {"kind": "node_group", "name": "Human body"}, "setting": "Wide lips", "kind": "shape"},
-    {"offer": {"kind": "node_group", "name": "Human body"}, "setting": "Press lips", "kind": "shape"},
-    {"offer": {"kind": "node_group", "name": "Human body"}, "setting": "Lower lip in", "kind": "shape"},
     {
-      "offer": {"kind": "node_group", "name": "Human body"},
+      "offer": {
+        "kind": "node_group",
+        "name": "Human body"
+      },
+      "setting": "Smile left",
+      "kind": "shape"
+    },
+    {
+      "offer": {
+        "kind": "node_group",
+        "name": "Human body"
+      },
+      "setting": "Smile right",
+      "kind": "shape"
+    },
+    {
+      "offer": {
+        "kind": "node_group",
+        "name": "Human body"
+      },
+      "setting": "Brow up left",
+      "kind": "shape"
+    },
+    {
+      "offer": {
+        "kind": "node_group",
+        "name": "Human body"
+      },
+      "setting": "Brow up right",
+      "kind": "shape"
+    },
+    {
+      "offer": {
+        "kind": "node_group",
+        "name": "Human body"
+      },
+      "setting": "Frown",
+      "kind": "shape"
+    },
+    {
+      "offer": {
+        "kind": "node_group",
+        "name": "Human body"
+      },
+      "setting": "Worry",
+      "kind": "shape"
+    },
+    {
+      "offer": {
+        "kind": "node_group",
+        "name": "Human body"
+      },
+      "setting": "Lips apart",
+      "kind": "shape"
+    },
+    {
+      "offer": {
+        "kind": "node_group",
+        "name": "Human body"
+      },
+      "setting": "Jaw open",
+      "kind": "shape"
+    },
+    {
+      "offer": {
+        "kind": "node_group",
+        "name": "Human body"
+      },
+      "setting": "Pucker",
+      "kind": "shape"
+    },
+    {
+      "offer": {
+        "kind": "node_group",
+        "name": "Human body"
+      },
+      "setting": "Funnel",
+      "kind": "shape"
+    },
+    {
+      "offer": {
+        "kind": "node_group",
+        "name": "Human body"
+      },
+      "setting": "Wide lips",
+      "kind": "shape"
+    },
+    {
+      "offer": {
+        "kind": "node_group",
+        "name": "Human body"
+      },
+      "setting": "Press lips",
+      "kind": "shape"
+    },
+    {
+      "offer": {
+        "kind": "node_group",
+        "name": "Human body"
+      },
+      "setting": "Lower lip in",
+      "kind": "shape"
+    },
+    {
+      "offer": {
+        "kind": "node_group",
+        "name": "Human body"
+      },
       "setting": "Look left",
       "kind": "shape",
       "about": "The lids follow the eye. The eye itself is a separate part"
     },
     {
-      "offer": {"kind": "node_group", "name": "Human body"},
+      "offer": {
+        "kind": "node_group",
+        "name": "Human body"
+      },
       "setting": "Look up",
       "kind": "shape",
       "about": "The lids follow the eye. The eye itself is a separate part"
@@ -1105,15 +1925,25 @@
     {
       "specification": "github:StoryUniverseStudio/human-body/hm08-fit",
       "version": 1,
-      "offer": {"kind": "node_group", "name": "Human body"},
-      "settings": {"Fitting mesh": true},
+      "offer": {
+        "kind": "node_group",
+        "name": "Human body"
+      },
+      "settings": {
+        "Fitting mesh": true
+      },
       "file": "specification/hm08-fit-1.json"
     },
     {
       "specification": "github:StoryUniverseStudio/human-body/hm08-fit",
       "version": 1,
-      "offer": {"kind": "object", "name": "Human body"},
-      "settings": {"Fitting mesh": true},
+      "offer": {
+        "kind": "object",
+        "name": "Human body"
+      },
+      "settings": {
+        "Fitting mesh": true
+      },
       "file": "specification/hm08-fit-1.json"
     }
   ]

@@ -105,10 +105,9 @@ Turn on **Fitting mesh** to get a plain surface for fitting clothes and placing 
 - The average build is MakeHuman's, which is slim compared with many real people.
 - Ancestry changes shape only, not colour.
 - Past 90, the changes with age are our own estimate. So are children's head size, limb lengths and faces. Their height follows the WHO's medians, [from birth to 5](https://www.who.int/tools/child-growth-standards/standards/length-height-for-age) and [from 5 to 19](https://www.who.int/tools/growth-reference-data-for-5to19-years/indicators/height-for-age).
-- A baby stands like everyone else, because there's no rig yet.
+- A baby stands like everyone else, unless you pose it.
 - The chest changes from the smooth shape to the adult one in one step at 18.
-- The fitting mesh is new. No clothes or skeleton have been fitted to it yet.
-- It has no rig, so it can't be posed yet.
+- It has no skeleton of its own. [Human rig](https://github.com/StoryUniverseStudio/human-rig) fits it, and [Human figure](https://github.com/StoryUniverseStudio/human-figure) is a whole person that can be posed. No clothes have been fitted to the fitting mesh yet.
 
 ## Where it comes from
 
@@ -140,6 +139,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.6.2:** the readme points to [Human rig](https://github.com/StoryUniverseStudio/human-rig) and [Human figure](https://github.com/StoryUniverseStudio/human-figure). The Blender file is the same
 - **1.6.1:** when a child says "f" or "v", the lower lip now meets the upper teeth all the way round. Nothing else changes
 - **1.6.0:** adds common people under `presets`, lists the settings that move something, and says that the body follows the `hm08-fit` specification. The material slot starts with a plain grey instead of empty. The shape and settings are the same. The script that makes it is now in [Asset authoring](https://github.com/StoryUniverseStudio/asset-authoring)
 - **1.5.0:** Age now starts at birth. Also fixes the lining of the mouth, which could show through the skin with the jaw wide open or with strong expressions. Nothing else changes from 2 up
